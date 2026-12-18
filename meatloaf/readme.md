@@ -6,7 +6,8 @@ Take an ESP32S3, I took the "ESP32S3 DEVKITC 1".
 Connect 6 wires to an IEC DIN connector (I used a female one).
 See [directory](https://github.com/idolpx/meatloaf/tree/main/boards) for which pins.
 This is scary, because IEC is 5V and ESP32 is 3V3. However, it seems that the ESP pins 
-are 5V [compliant](https://github.com/bdring/6-Pack_CNC_Controller/issues/31) for low currents.
+are 5V [compliant](https://github.com/bdring/6-Pack_CNC_Controller/issues/31) for low currents
+([facebook link)[https://www.facebook.com/groups/1499045113679103/posts/1731855033731442/?comment_id=1732364133680532]).
 Finally flash firmware, this can be done with PlatformIO (Arduino via VSCode) or 
 the [web](https://flash.meatloaf.cc). I had some trouble find the correct image (sorry, forgot).
 
