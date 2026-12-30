@@ -11,7 +11,7 @@ How funny can you get it.
 
 This is the picture that AI made, it looks pretty good, but I need to spend some extra time on it still.
 
-![Power architecture](powerarch.png)
+![Power architecture](powerarch.jpg)
 
 
 (end)

@@ -6,7 +6,7 @@ Various "How to xxx" questions and answers for the C64 (Commodore 64) that I wan
 ## C64 power architecture
 
 I've always been puzzled by the power architecture of the commodore C64.
-My first [analisys](c64powerarch).
+My first [analysis](c64powerarch).
 
 
 ## Editing D64 files: DrD64
