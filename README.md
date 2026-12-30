@@ -3,6 +3,12 @@
 Various "How to xxx" questions and answers for the C64 (Commodore 64) that I want to remember. Some are linking to my old [howto repo](https://github.com/maarten-pennings/howto).
 
 
+## C64 power architecture
+
+I've always been puzzled by the power architecture of the commodore C64.
+My first [analisys](c64powerarch).
+
+
 ## Editing D64 files: DrD64
 
 My first vibe coded [project](https://github.com/maarten-pennings/drd64).
