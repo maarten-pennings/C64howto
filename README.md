@@ -3,9 +3,9 @@
 Various "How to xxx" questions and answers for the C64 (Commodore 64) that I want to remember. Some are linking to my old [howto repo](https://github.com/maarten-pennings/howto).
 
 
-## Editing D64 files: DRD64
+## Editing D64 files: DrD64
 
-My first vibe code [project](https://github.com/maarten-pennings/drd64).
+My first vibe coded [project](https://github.com/maarten-pennings/drd64).
 It results in a [web based d64 editor](https://maarten-pennings.github.io/DrD64).
 
 
